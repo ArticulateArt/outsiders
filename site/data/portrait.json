@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "source_wave": "815542b5-e8a5-4380-b825-5823a91c4c71",
  "note": "Witnessed via :outsiders: by someone inside the chain of trust rooted in Articulate (up to 2 grants of OUTSIDERS Grant Rep from him). Lenient detection: reaction on drop / on reply / typed reply. review=true → attribution to verify. Image-less (X-link-only) submissions excluded.",
  "works": [
@@ -1656,15 +1656,15 @@
   {
    "drop": "8eb62ecc-869e-4cfc-a6e1-3ed3377aeb7e",
    "makers": [
-    "crimsonovoidchk"
+    "crimson0voidchk"
    ],
    "witnesses": [
     "Articulate"
    ],
    "img": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_229d94ee-76cf-4160-8401-8b3f32d2d5fe/a2e23042-c306-427c-a14e-4722a6415410.jpeg",
    "full": "Freedom to Burn",
-   "nx": 0.7972,
-   "ny": 0.135,
+   "nx": 0.7806,
+   "ny": 0.4231,
    "review": false,
    "posted": "2025-05-26T00:42:40.221Z"
   },
